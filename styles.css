@@ -1,0 +1,67 @@
+/* Estilo general del cuerpo */
+body {
+  font-family: 'Times New Roman', sans-serif;
+  background-color: #A9DFBF;
+  margin: 0;
+  padding: 0;
+}
+
+/* Encabezado tipo banner */
+.banner {
+  background-color: #3c88b7;
+  color: #3db916;
+  text-align: center;
+  padding: 10px 10px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.banner h1 {
+  margin: 0;
+  font-size: 40px;
+}
+
+/* Navegación dentro del banner */
+nav {
+  margin-top: 20px;
+}
+
+nav a {
+  margin: 0 20px;
+  font-size: 30px;
+  text-decoration: none;
+  color: Lightblue;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #212121;
+  text-decoration: underline;
+}
+
+/* Título principal en cada página */
+h2 {
+  font-size: 80px;
+  color: #689f38;
+  text-align: center;
+  margin-top: 50px;
+}
+
+/* Párrafos */
+p {
+  font-size: 60px;
+  color: #283747 ;
+  text-align: center;
+}
+
+/* Sección principal */
+main {
+  padding: 40px 20px;
+}
+
+/* Estilo para enlaces tipo botón si se usan */
+.banner-content h2 {
+  margin: 0;
+}
